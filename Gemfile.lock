@@ -611,7 +611,7 @@ GEM
     ruby-ole (1.2.13.1)
     ruby-progressbar (1.13.0)
     ruby2_keywords (0.0.5)
-    rubyntlm (0.6.5)
+    rubyntlm (0.6.8)
       base64
     rubyzip (2.4.1)
     securerandom (0.4.1)
@@ -822,6 +822,7 @@ DEPENDENCIES
   kitchen-inspec (= 3.0.0)
   kitchen-salt (= 0.7.2)
   net-ssh (>= 7.0.0)
+  rubyntlm (>= 0.6.6)
   test-kitchen (= 3.9.0)
 
 BUNDLED WITH

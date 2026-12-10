@@ -22,3 +22,5 @@ gem 'kitchen-salt', '0.7.2'
 gem 'net-ssh', '>= 7.0.0'
 
 gem 'test-kitchen', '3.9.0'
+
+gem 'rubyntlm', '>= 0.6.6'
