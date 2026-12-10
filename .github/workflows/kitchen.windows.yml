@@ -22,9 +22,9 @@ jobs:
       - name: 'Check out code'
         uses: 'actions/checkout@v4'
       - name: 'Set up Ruby'
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
-          ruby-version: '3.1.6'
+          ruby-version: '3.3'
           bundler-cache: true
       - name: 'Set up test user'
         run: |
@@ -52,9 +52,9 @@ jobs:
       - name: 'Check out code'
         uses: 'actions/checkout@v4'
       - name: 'Set up Ruby'
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
-          ruby-version: '3.1.6'
+          ruby-version: '3.3'
           bundler-cache: true
       - name: 'Set up test user'
         run: |
